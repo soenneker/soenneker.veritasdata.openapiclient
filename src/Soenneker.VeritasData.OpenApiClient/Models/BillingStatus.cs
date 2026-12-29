@@ -116,7 +116,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("stripe_mode", StripeMode);
             writer.WriteBoolValue("webhook_endpoint", WebhookEndpoint);
             writer.WriteBoolValue("webhook_events", WebhookEvents);
-            writer.WriteBoolValue("webhook_secret", WebhookSecret);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("webhook_secret", WebhookSecret);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

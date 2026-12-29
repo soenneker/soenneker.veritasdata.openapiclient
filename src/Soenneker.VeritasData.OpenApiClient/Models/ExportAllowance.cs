@@ -108,7 +108,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("per_day", PerDay);
             writer.WriteIntValue("remaining_today", RemainingToday);
             writer.WriteIntValue("used_today", UsedToday);
-            writer.WriteStringValue("via", Via);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("via", Via);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

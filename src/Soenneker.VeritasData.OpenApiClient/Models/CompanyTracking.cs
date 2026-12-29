@@ -87,7 +87,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("date_changes", DateChanges);
             writer.WriteStringValue("endpoint", Endpoint);
             writer.WriteIntValue("events", Events);
-            writer.WriteDateTimeOffsetValue("since", Since);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateTimeOffsetValue("since", Since);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

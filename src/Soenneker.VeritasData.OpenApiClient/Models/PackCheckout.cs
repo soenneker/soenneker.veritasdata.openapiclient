@@ -95,7 +95,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("id", Id);
             writer.WriteIntValue("price_usd", PriceUsd);
             writer.WriteStringValue("product", Product);
-            writer.WriteStringValue("url", Url);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("url", Url);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

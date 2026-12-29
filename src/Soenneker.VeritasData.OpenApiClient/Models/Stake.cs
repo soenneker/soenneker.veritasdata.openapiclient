@@ -166,7 +166,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDoubleValue("shared_voting", SharedVoting);
             writer.WriteDoubleValue("shares_owned", SharesOwned);
             writer.WriteDoubleValue("sole_voting", SoleVoting);
-            writer.WriteStringValue("source_url", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("source_url", SourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

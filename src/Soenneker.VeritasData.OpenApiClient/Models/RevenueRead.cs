@@ -95,7 +95,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.RevenueReadReason>("reason", Reason);
             writer.WriteStringValue("sentence", Sentence);
             writer.WriteDoubleValue("value_usd", ValueUsd);
-            writer.WriteDoubleValue("xbrl_value_usd", XbrlValueUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("xbrl_value_usd", XbrlValueUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

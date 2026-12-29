@@ -59,7 +59,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
         {
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteDoubleValue("match_pct", MatchPct);
-            writer.WriteDoubleValue("read_pct", ReadPct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("read_pct", ReadPct);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

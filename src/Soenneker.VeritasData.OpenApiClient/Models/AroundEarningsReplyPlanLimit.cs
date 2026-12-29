@@ -105,7 +105,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("limit_capped_from", LimitCappedFrom);
             writer.WriteBoolValue("older_rows_left_out", OlderRowsLeftOut);
             writer.WriteStringValue("plan", Plan);
-            writer.WriteIntValue("rows_per_call", RowsPerCall);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("rows_per_call", RowsPerCall);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

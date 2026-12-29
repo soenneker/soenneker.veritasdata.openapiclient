@@ -215,7 +215,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("requested_at", RequestedAt);
             writer.WriteIntValue("rows", Rows);
             writer.WriteStringValue("status", Status);
-            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.ExportUniverse>("universe", Universe);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.ExportUniverse>("universe", Universe);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

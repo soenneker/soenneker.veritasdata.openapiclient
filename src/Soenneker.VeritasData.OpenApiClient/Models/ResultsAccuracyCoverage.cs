@@ -194,7 +194,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("releases_parsed", ReleasesParsed);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("revenue", Revenue);
             writer.WriteStringValue("scope", Scope);
-            writer.WriteStringValue("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

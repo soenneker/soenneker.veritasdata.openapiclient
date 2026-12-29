@@ -102,7 +102,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("disclaimer", Disclaimer);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.NextEventAsOfEvent>("event", Event);
             writer.WriteStringValue("ticker", Ticker);
-            writer.WriteDateTimeOffsetValue("tracked_from", TrackedFrom);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateTimeOffsetValue("tracked_from", TrackedFrom);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

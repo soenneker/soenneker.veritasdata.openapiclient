@@ -509,7 +509,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("status", Status);
             writer.WriteStringValue("symbol", Symbol);
             writer.WriteBoolValue("terms_conflict", TermsConflict);
-            writer.WriteStringValue("terms_source_url", TermsSourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("terms_source_url", TermsSourceUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -159,7 +159,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("source_type", SourceType);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.Timing>("timing", Timing);
-            writer.WriteStringValue("weekday", Weekday);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("weekday", Weekday);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

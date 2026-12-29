@@ -180,7 +180,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.EventStatus>("old_status", OldStatus);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteStringValue("ticker", Ticker);
-            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.Timing>("timing", Timing);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.Timing>("timing", Timing);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

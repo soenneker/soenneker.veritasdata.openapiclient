@@ -88,7 +88,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.BillingStatus>("billing", Billing);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.HealthReplyChecksProperty>("checks", Checks);
             writer.WriteBoolValue("maintenance", Maintenance);
-            writer.WriteBoolValue("ok", Ok);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteBoolValue("ok", Ok);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

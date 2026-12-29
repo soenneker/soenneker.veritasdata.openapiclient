@@ -2,7 +2,7 @@
   "descriptionHash": "ADC8E469C4B89C38E6688A0E687B1B78C17CAE66B9864FBC22E465FA16F064F25270475A3C7BC4425D53740F73E73EBD32295E76908B5C9678EADECEEB3F3475",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.38.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "VeritasDataOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.VeritasData.OpenApiClient",

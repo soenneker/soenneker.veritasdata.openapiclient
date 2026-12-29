@@ -116,7 +116,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("fiscal_period", FiscalPeriod);
             writer.WriteDateValue("report_date", ReportDate);
             writer.WriteStringValue("report_source_url", ReportSourceUrl);
-            writer.WriteIntValue("window_days", WindowDays);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("window_days", WindowDays);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

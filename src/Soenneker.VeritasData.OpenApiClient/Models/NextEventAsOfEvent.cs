@@ -91,7 +91,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("fiscal_period", FiscalPeriod);
             writer.WriteDateValue("report_date", ReportDate);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.EventStatus>("status", Status);
-            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

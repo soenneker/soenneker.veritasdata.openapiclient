@@ -165,7 +165,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<UntypedNode>("report_date", ReportDate);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.UnknownStatus>("status", Status);
             writer.WriteStringValue("status_help", StatusHelp);
-            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("ticker", Ticker);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

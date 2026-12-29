@@ -88,7 +88,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("eps", Eps);
             writer.WriteIntValue("releases", Releases);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("revenue", Revenue);
-            writer.WriteIntValue("year", Year);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("year", Year);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -222,7 +222,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDoubleValue("sole_voting", SoleVoting);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteStringValue("title_of_class", TitleOfClass);
-            writer.WriteDoubleValue("value_usd", ValueUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("value_usd", ValueUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

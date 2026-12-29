@@ -151,7 +151,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("price_usd_year", PriceUsdYear);
             writer.WriteBoolValue("redistribution_licence", RedistributionLicence);
             writer.WriteIntValue("requests_per_day", RequestsPerDay);
-            writer.WriteStringValue("signup", Signup);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("signup", Signup);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -208,7 +208,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDateValue("to", To);
             writer.WriteDateTimeOffsetValue("tracked_from", TrackedFrom);
             writer.WriteCollectionOfPrimitiveValues<string>("unknown_tickers", UnknownTickers);
-            writer.WriteStringValue("watchlist", Watchlist);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("watchlist", Watchlist);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

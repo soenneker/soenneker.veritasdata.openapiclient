@@ -124,7 +124,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("security_name", SecurityName);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.ScheduledStatus>("status", Status);
-            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

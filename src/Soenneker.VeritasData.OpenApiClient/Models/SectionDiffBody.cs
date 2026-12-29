@@ -87,7 +87,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("chars_removed", CharsRemoved);
             writer.WriteCollectionOfObjectValues<global::Soenneker.VeritasData.OpenApiClient.Models.DiffPassage>("passages", Passages);
             writer.WriteBoolValue("passages_truncated", PassagesTruncated);
-            writer.WriteDoubleValue("similarity", Similarity);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("similarity", Similarity);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

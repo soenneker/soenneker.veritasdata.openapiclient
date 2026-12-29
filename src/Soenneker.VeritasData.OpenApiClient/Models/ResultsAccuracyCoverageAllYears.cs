@@ -97,7 +97,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("eps", Eps);
             writer.WriteBoolValue("meets_exit_bar", MeetsExitBar);
             writer.WriteIntValue("releases_parsed", ReleasesParsed);
-            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("revenue", Revenue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.AccuracyFigure>("revenue", Revenue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

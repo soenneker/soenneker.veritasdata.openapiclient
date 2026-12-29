@@ -173,7 +173,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("sentence", Sentence);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.AnnouncedStatus>("status", Status);
-            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -116,7 +116,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.NextEventFiledEventReasonAnyOf1>("event_reason", EventReason);
             writer.WriteStringValue("note", Note);
             writer.WriteStringValue("ticker", Ticker);
-            writer.WriteDateTimeOffsetValue("tracked_from", TrackedFrom);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateTimeOffsetValue("tracked_from", TrackedFrom);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

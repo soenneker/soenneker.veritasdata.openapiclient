@@ -94,7 +94,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.EpsReadReason>("reason", Reason);
             writer.WriteStringValue("sentence", Sentence);
             writer.WriteDoubleValue("value", Value);
-            writer.WriteDoubleValue("xbrl_value", XbrlValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("xbrl_value", XbrlValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

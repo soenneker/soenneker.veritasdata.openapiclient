@@ -115,7 +115,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("filings_approx", FilingsApprox);
             writer.WriteIntValue("open_events", OpenEvents);
             writer.WriteDoubleValue("pct_confirmed_14d", PctConfirmed14d);
-            writer.WriteIntValue("reported", Reported);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("reported", Reported);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

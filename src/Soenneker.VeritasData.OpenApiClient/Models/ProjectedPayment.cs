@@ -110,7 +110,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDateValue("pay_date", PayDate);
             writer.WriteDateValue("record_date", RecordDate);
             writer.WriteStringValue("source_url", SourceUrl);
-            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.ProjectedPaymentStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.ProjectedPaymentStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

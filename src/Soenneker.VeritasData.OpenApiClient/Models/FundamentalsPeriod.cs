@@ -81,7 +81,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             if(ReferenceEquals(writer, null)) throw new ArgumentNullException(nameof(writer));
             writer.WriteStringValue("fiscal_period", FiscalPeriod);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.FundamentalsPeriodLinesProperty>("lines", Lines);
-            writer.WriteDateValue("period_end", PeriodEnd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateValue("period_end", PeriodEnd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

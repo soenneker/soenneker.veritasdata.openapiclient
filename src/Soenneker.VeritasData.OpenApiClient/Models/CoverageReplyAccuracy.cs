@@ -168,7 +168,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("releases_scored", ReleasesScored);
             writer.WriteDateTimeOffsetValue("run_at", RunAt);
             writer.WriteDateValue("since", Since);
-            writer.WriteIntValue("with_estimate", WithEstimate);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("with_estimate", WithEstimate);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

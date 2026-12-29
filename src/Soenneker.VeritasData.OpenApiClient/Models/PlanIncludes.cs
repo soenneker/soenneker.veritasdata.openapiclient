@@ -101,7 +101,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteBoolValue("watchlist_alerts", WatchlistAlerts);
             writer.WriteIntValue("watchlists", Watchlists);
             writer.WriteIntValue("watchlist_tickers", WatchlistTickers);
-            writer.WriteIntValue("webhook_endpoints", WebhookEndpoints);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("webhook_endpoints", WebhookEndpoints);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

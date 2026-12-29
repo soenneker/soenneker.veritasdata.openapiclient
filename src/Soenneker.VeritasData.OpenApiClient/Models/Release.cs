@@ -250,7 +250,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteBoolValue("renamed", Renamed);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.RevenueRead>("revenue", Revenue);
             writer.WriteStringValue("source_url", SourceUrl);
-            writer.WriteStringValue("webcast_url", WebcastUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("webcast_url", WebcastUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -257,7 +257,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("status_help", StatusHelp);
             writer.WriteStringValue("ticker", Ticker);
             writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.Timing>("timing", Timing);
-            writer.WriteStringValue("webcast_url", WebcastUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("webcast_url", WebcastUrl);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

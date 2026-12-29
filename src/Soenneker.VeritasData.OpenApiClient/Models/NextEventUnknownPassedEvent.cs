@@ -112,7 +112,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("note", Note);
             writer.WriteDateValue("report_date", ReportDate);
             writer.WriteStringValue("source_url", SourceUrl);
-            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.EventStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteEnumValue<global::Soenneker.VeritasData.OpenApiClient.Models.EventStatus>("status", Status);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

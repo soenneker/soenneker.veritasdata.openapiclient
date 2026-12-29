@@ -138,7 +138,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDoubleValue("monthly_usd", MonthlyUsd);
             writer.WriteStringValue("plan", Plan);
             writer.WriteDoubleValue("price_usd", PriceUsd);
-            writer.WriteDoubleValue("prorated_usd", ProratedUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("prorated_usd", ProratedUsd);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -180,7 +180,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("period_guided", PeriodGuided);
             writer.WriteStringValue("reason", Reason);
             writer.WriteDateValue("release_date", ReleaseDate);
-            writer.WriteStringValue("sentence", Sentence);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("sentence", Sentence);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

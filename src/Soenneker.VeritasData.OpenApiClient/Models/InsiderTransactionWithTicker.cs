@@ -291,7 +291,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteStringValue("ticker", Ticker);
             writer.WriteStringValue("transaction_code", TransactionCode);
-            writer.WriteDateValue("transaction_date", TransactionDate);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDateValue("transaction_date", TransactionDate);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

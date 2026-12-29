@@ -144,7 +144,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteDateTimeOffsetValue("measured_at", MeasuredAt);
             writer.WriteIntValue("releases_parsed", ReleasesParsed);
             writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.ResultsAccuracyEps>("revenue", Revenue);
-            writer.WriteStringValue("scope", Scope);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("scope", Scope);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

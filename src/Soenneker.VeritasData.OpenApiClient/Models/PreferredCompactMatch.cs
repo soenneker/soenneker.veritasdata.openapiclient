@@ -102,7 +102,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteCollectionOfPrimitiveValues<string>("aliases", Aliases);
             writer.WriteStringValue("cusip", Cusip);
             writer.WriteStringValue("security_name", SecurityName);
-            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("symbol", Symbol);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

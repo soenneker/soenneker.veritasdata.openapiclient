@@ -165,7 +165,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("releases_counted", ReleasesCounted);
             writer.WriteDoubleValue("timing_consistency", TimingConsistency);
             writer.WriteDoubleValue("typical_lead_days", TypicalLeadDays);
-            writer.WriteDoubleValue("weekday_consistency", WeekdayConsistency);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("weekday_consistency", WeekdayConsistency);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

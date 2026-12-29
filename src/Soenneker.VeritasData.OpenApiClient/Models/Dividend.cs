@@ -327,7 +327,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("sentence", Sentence);
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteBoolValue("xbrl_disagrees", XbrlDisagrees);
-            writer.WriteDoubleValue("xbrl_value", XbrlValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteDoubleValue("xbrl_value", XbrlValue);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

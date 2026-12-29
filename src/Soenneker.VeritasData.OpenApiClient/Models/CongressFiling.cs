@@ -179,7 +179,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("source_url", SourceUrl);
             writer.WriteStringValue("state_dst", StateDst);
             writer.WriteIntValue("unparsed_rows", UnparsedRows);
-            writer.WriteIntValue("year", Year);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteIntValue("year", Year);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

@@ -151,7 +151,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteStringValue("first_fiscal_period", FirstFiscalPeriod);
             writer.WriteDateValue("last", Last);
             writer.WriteStringValue("last_fiscal_period", LastFiscalPeriod);
-            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.CompanyReleasesCoveragePerYearProperty>("per_year", PerYear);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteObjectValue<global::Soenneker.VeritasData.OpenApiClient.Models.CompanyReleasesCoveragePerYearProperty>("per_year", PerYear);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }

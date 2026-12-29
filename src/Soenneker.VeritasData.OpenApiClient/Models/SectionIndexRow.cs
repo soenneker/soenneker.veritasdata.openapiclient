@@ -94,7 +94,7 @@ namespace Soenneker.VeritasData.OpenApiClient.Models
             writer.WriteIntValue("end", End);
             writer.WriteStringValue("name", Name);
             writer.WriteIntValue("start", Start);
-            writer.WriteStringValue("title", Title);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
+            writer.WriteStringValue("title", Title);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             
         }
     }
